@@ -1,0 +1,32 @@
+{
+  "name": "arka-marketplace",
+  "version": "1.0.0",
+  "description": "Arka Marketplace - Buy and sell products in corporate community",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm run bootstrap",
+    "bootstrap": "npm install --workspaces",
+    "dev": "npm run dev --workspace=backend & npm run dev --workspace=web & npm run dev --workspace=mobile",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "marketplace",
+    "buy-sell",
+    "corporate",
+    "ecommerce",
+    "community"
+  ],
+  "author": "Arka Team",
+  "license": "MIT"
+}

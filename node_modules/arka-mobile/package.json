@@ -1,0 +1,42 @@
+{
+  "name": "arka-mobile",
+  "version": "1.0.0",
+  "description": "Arka Marketplace - React Native Mobile App",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "expo": "^50.0.0",
+    "expo-status-bar": "^1.6.0",
+    "react": "18.2.0",
+    "react-native": "0.74.1",
+    "@react-navigation/bottom-tabs": "^6.5.20",
+    "@react-navigation/native": "^6.1.17",
+    "@react-navigation/stack": "^6.3.29",
+    "react-native-screens": "^3.27.0",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-gesture-handler": "^2.14.0",
+    "axios": "^1.6.2",
+    "react-native-toast-notifications": "^3.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@testing-library/react-native": "^12.1.0",
+    "jest": "^29.5.0"
+  },
+  "keywords": [
+    "marketplace",
+    "mobile",
+    "react-native",
+    "ios",
+    "android"
+  ],
+  "author": "Arka Team",
+  "license": "MIT"
+}
